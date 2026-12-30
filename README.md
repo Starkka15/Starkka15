@@ -33,7 +33,7 @@ Most of my repos carry a full [AI disclosure](https://github.com/Starkka15) expl
 The best source-available AI chat app for Android. SillyTavern-compatible — character cards, group chats, lorebooks — with on-device inference so your conversations can stay entirely on your phone. Also ported to [Windows 10 Mobile / UWP](https://github.com/Starkka15/PocketTavern.UWP) and [iOS](https://github.com/Starkka15/PocketTavern.iOS), with [CardVault](https://github.com/Starkka15/cardvault) as its character card index, because a chat client is exactly the kind of app an old phone can still do well.
 
 ### 🎮 [GameVault](https://github.com/Starkka15/GameVault)
-Multi-store game launcher for the Steam Deck — Epic, GOG, and Amazon built in, with EA, Ubisoft, itch.io, ZOOM, and RPG Maker titles added through optional [extensions](https://github.com/Starkka15/GameVault-Extensions) — installed and launched from Game Mode like native games. Community fork of Junk-Store, kept open and kept moving.
+Multi-store game launcher for the Steam Deck — Epic, GOG, Amazon, itch.io, EA, Ubisoft, ZOOM, and RPG Maker titles, some through optional [extensions](https://github.com/Starkka15/GameVault-Extensions) — installed and launched from Game Mode like native games. Community fork of Junk-Store, kept open and kept moving.
 
 ## Console games, natively on PC
 
